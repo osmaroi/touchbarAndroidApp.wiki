@@ -1,6 +1,6 @@
 Welcome to the touchbarAndroidApp wiki!
 
-
+![TouchBar](https://github.com/osmaroi/touchbarAndroidApp/blob/master/logo.png?raw=true)
 
 
 Recomendaciones para el desarrollo:
